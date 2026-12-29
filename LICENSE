@@ -1,0 +1,23 @@
+Copyright (c) 2026 Anima Divide
+
+Proprietary — All Rights Reserved.
+
+This documentation showcase and the NocturneNet software, documentation,
+configuration, tests, and build scripts it describes (together, the "Materials")
+are the proprietary property of Anima Divide. All rights reserved.
+
+No license is granted to copy, modify, merge, publish, distribute, sublicense,
+sell, or otherwise exploit the Materials, in whole or in part, except with
+prior written authorization from Anima Divide.
+
+This repository contains documentation only. No source code or executable
+distribution is included, and nothing in this repository grants any right to
+receive, inspect, or use the NocturneNet source code or binaries.
+
+Third-party components used by NocturneNet remain under their own licenses.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+ANIMA DIVIDE BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE MATERIALS OR THEIR USE.
